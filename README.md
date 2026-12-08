@@ -4,7 +4,7 @@ Je conçois des applications et des expériences interactives pour **smartphone 
 Issu d'un parcours croisant **Lettres modernes**, **Management de projet** et **ingénierie logicielle à l'École 42**, j'allie développement logiciel, création d'assets graphiques et animations, ergonomie et diffusion produit (marketing & SEO).
 
 
-📫 **Contact :** aurgeorgn@student.42nice.fr  
+📫 **Contact :** aurgeorg@student.42nice.fr  
 📍 **Localisation :** Nice / Côte d'Azur — Mobilité & télétravail
 
 ---
